@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "DomoChabb — Domotique",
+  "short_name": "DomoChabb",
+  "description": "Pilote les lampes, la porte et l’alarme avec DomoChabb.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#eaf4ff",
+  "theme_color": "#eaf4ff",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
