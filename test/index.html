@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minuteur 20 s</title>
+<meta name="theme-color" content="#0f2b3d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="ring">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <circle class="track" cx="60" cy="60" r="54"/>
+      <circle class="bar" id="bar" cx="60" cy="60" r="54"/>
+    </svg>
+    <div class="time" id="time" role="timer" aria-live="off">20</div>
+  </div>
+  <button id="go" type="button">Lancer 20 secondes</button>
+  <p id="msg" role="status">Prêt.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
