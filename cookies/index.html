@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cookie Focus</title>
+<meta name="theme-color" content="#2b1d3f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="login" class="screen">
+  <img src="icon-192.png" alt="" width="120">
+  <h1>Cookie Focus</h1>
+  <p>Pose ton téléphone, ta boulangerie travaille.</p>
+  <input id="name" placeholder="Ton pseudo" maxlength="20" autocomplete="username">
+  <input id="pass" type="password" placeholder="Mot de passe de la bande" autocomplete="current-password">
+  <button id="enter">Entrer</button>
+  <p id="error" role="alert"></p>
+</section>
+
+<main id="app" class="screen" hidden>
+  <header><span><b id="chips">0</b> pépites</span><span><b id="cookies">0</b> cookies</span></header>
+
+  <div data-page="focus">
+    <div class="oven"><span id="goalText">25 min</span></div>
+    <div id="durations">
+      <button data-min="15">15 min</button><button data-min="25" class="on">25 min</button>
+      <button data-min="60">1 h</button><button data-min="0">Libre</button>
+    </div>
+    <button id="start">Lancer la fournée</button>
+    <p>10 pépites par minute, +20 % si tu tiens l’objectif.<br>Garde l’appli ouverte : la quitter plus de 10 secondes (ou verrouiller) arrête la fournée.</p>
+  </div>
+
+  <div data-page="shop" hidden>
+    <h2>Ta boulangerie</h2>
+    <p><b id="cps">0</b> cookies par seconde</p>
+    <ul id="shop"></ul>
+  </div>
+
+  <div data-page="social" hidden>
+    <h2>Les copains</h2>
+    <p id="socialInfo"></p>
+    <ul id="players"></ul>
+  </div>
+
+  <div data-page="me" hidden>
+    <h2 id="hello"></h2>
+    <p id="stats"></p>
+    <button id="share">Partager mon score aux copains</button>
+    <button id="logout" class="ghost">Se déconnecter</button>
+  </div>
+
+  <nav>
+    <button data-tab="focus" class="on">Focus</button>
+    <button data-tab="shop">Usines</button>
+    <button data-tab="social">Social</button>
+    <button data-tab="me">Profil</button>
+  </nav>
+</main>
+
+<section id="session" class="screen" hidden>
+  <p>Fournée en cours. Pose le téléphone.</p>
+  <div id="timer">00:00</div>
+  <p><b id="earned">0</b> pépites gagnées</p>
+  <button id="check" hidden>Je suis toujours là</button>
+  <button id="stop" class="ghost">Arrêter la fournée</button>
+</section>
+
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
